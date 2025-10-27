@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt Oscar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Oscar</a>
+
+    <nav>
+      <a href="index.html">Landingsside</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="Ommeg.html">Om Meg</a>
+    </nav>
+</header>
+
+<section class="kontakt-side">
+    <div class="kontakt-innhold">
+        <h1>Kontakt Meg</h1>
+        <p>Du kan kontakte meg på følgende måter:</p>
+        <ul>
+            <li>E-post: <a href="mailto:oscarkolnes@gmail.com">oscarkolnes@gmail.com</a></li>
+            <li>Telefon: +47 929 89 381</li>
+        </ul>
+        <p>Fyll ut skjemaet under for å sende meg en melding:</p>
+
+        <!-- Formspree skjema -->
+        <form action="https://formspree.io/f/mgvngdbb" method="POST">
+            <label for="navn">Navn:</label><br>
+            <input type="text" id="navn" name="navn" placeholder="Ditt navn" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Din email" required><br><br>
+
+            <label for="melding">Melding:</label><br>
+            <textarea id="melding" name="melding" placeholder="Din melding" rows="5" required></textarea><br><br>
+
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
+
+
